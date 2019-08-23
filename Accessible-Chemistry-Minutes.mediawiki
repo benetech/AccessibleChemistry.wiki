@@ -1,5 +1,5 @@
 # Chemistry Meeting Minutes
-
+* [22-August-2019] (https://www.w3.org/2019/08/22-chem-web-pub-minutes.html)
 * [25-July-2019] (https://www.w3.org/2019/07/25-chem-web-pub-minutes.html)
 * [27-June-2019](https://www.w3.org/2019/06/27-chem-web-pub-minutes.html)
 
